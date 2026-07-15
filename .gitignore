@@ -1,0 +1,18 @@
+# Ignore pickle files
+*.pkl
+model.pkl
+vectorizer.pkl
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore virtual environments
+venv/
+.venv/
+
+# Ignore environment variables
+.env
+
+# Jupyter
+.ipynb_checkpoints/
